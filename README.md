@@ -36,9 +36,7 @@ The output is a new video file with:
 
 Install the required packages manually if needed:
 
-```bash
 python -m pip install opencv-python numpy ultralytics tqdm lapx
-```
 
 The script also attempts to install missing dependencies automatically when it runs.
 
@@ -46,17 +44,13 @@ The script also attempts to install missing dependencies automatically when it r
 
 From the project directory, run:
 
-```bash
 python speed.py <video_file>
-```
 
 If no video file is provided, the script defaults to `speed.mp4`.
 
 Example:
 
-```bash
 python speed.py highway_video.mp4
-```
 
 The processed output will be saved as a file named `<input_basename>_tracked.mp4`.
 
