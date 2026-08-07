@@ -71,7 +71,6 @@ The script includes several configuration values near the top of `speed.py`:
 If you need to adapt the detection region or perspective mapping, modify `ROAD_TRAPEZOID_FRACTIONS` and `METERS_PER_PIXEL`.
 
 ## How it works
-
 1. The script loads the input video and resizes frames to a fixed processing width.
 2. It defines a trapezoidal road region and computes a perspective transform to a bird's-eye view.
 3. YOLOv8 tracks vehicles belonging to vehicle classes.
@@ -79,14 +78,12 @@ If you need to adapt the detection region or perspective mapping, modify `ROAD_T
 5. The output video is annotated with speeds, warnings, and HUD metrics.
 
 ## Output
-
 The script writes an annotated video file and prints summary information including:
 - output file path
 - session top speed
 - track ID of the fastest detected vehicle
 
 ## Notes
-
 - The speed estimation is approximate and depends on the chosen perspective transform and the assumed lane width.
 - The current configuration supports vehicle classes: car, motorcycle, bus, and truck.
 - For best results, use a video with a fixed overhead or forward-facing camera and a relatively stable road plane.
